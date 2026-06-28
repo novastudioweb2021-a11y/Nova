@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova Studio • Graphic Design</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Inter', system_ui, sans-serif;
+        }
+        .section-padding {
+            padding-top: 6rem;
+            padding-bottom: 6rem;
+        }
+        .premium-card {
+            transition: all 0.4s cubic-bezier(0.4, 0.0, 0.2, 1);
+        }
+        .premium-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.25);
+        }
+        .service-card {
+            transition: all 0.4s cubic-bezier(0.4, 0.0, 0.2, 1);
+        }
+        .service-card:hover {
+            transform: translateY(-4px);
+            border-color: #6366f1;
+        }
+    </style>
+</head>
+<body class="bg-zinc-950 text-zinc-100 antialiased">
+
+    <!-- Navbar -->
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-zinc-950/95 border-b border-zinc-800">
+        <div class="max-w-screen-2xl mx-auto px-8 md:px-12 flex items-center justify-between h-20">
+            <div class="flex items-center gap-x-3">
+                <div class="w-9 h-9 flex items-center justify-center rounded-xl bg-white">
+                    <i class="fa-solid fa-star text-zinc-950 text-3xl"></i>
+                </div>
+                <span class="font-semibold text-2xl tracking-tighter">Nova Studio</span>
+            </div>
+
+            <div class="hidden md:flex items-center gap-x-10 text-sm">
+                <a href="#work" class="nav-link text-zinc-400 hover:text-white font-medium">Work</a>
+                <a href="#services" class="nav-link text-zinc-400 hover:text-white font-medium">Services</a>
+                <a href="#about" class="nav-link text-zinc-400 hover:text-white font-medium">About</a>
+                <a href="#contact" class="nav-link text-zinc-400 hover:text-white font-medium">Contact</a>
+            </div>
+
+            <div class="hidden md:block">
+                <a href="#contact" class="inline-flex items-center justify-center px-6 py-3 text-sm font-semibold bg-white text-zinc-950 rounded-full hover:bg-zinc-100 transition-all">Start a project</a>
+            </div>
+
+            <button id="mobile-menu-button" class="md:hidden w-10 h-10 flex items-center justify-center text-zinc-400">
+                <i class="fa-solid fa-bars text-xl"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero -->
+    <section class="pt-20 min-h-[100dvh] flex items-center border-b border-zinc-800">
+        <div class="max-w-screen-2xl mx-auto px-8 md:px-12 pt-12 pb-16">
+            <div class="max-w-4xl">
+                <div class="inline-flex items-center gap-x-2 px-4 py-1.5 rounded-full bg-zinc-900 border border-zinc-800 mb-8">
+                    <div class="w-1.5 h-1.5 bg-emerald-400 rounded-full animate-pulse"></div>
+                    <span class="text-xs font-medium tracking-[1.5px] text-zinc-400">ESTABLISHED 2021 • SCOTLAND</span>
+                </div>
+                
+                <h1 class="text-6xl md:text-7xl font-semibold tracking-tighter leading-none mb-6">
+                    Strategic design.<br>Enduring presence.
+                </h1>
+                
+                <p class="max-w-2xl text-xl md:text-2xl text-zinc-400 mb-10">
+                    Nova Studio is a graphic design practice based in Scotland, delivering refined visual identities and digital experiences for small businesses and startups across the United Kingdom.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#work" class="inline-flex items-center justify-center gap-x-3 px-8 py-4 border border-zinc-700 hover:border-zinc-500 text-sm font-semibold rounded-full transition-all">View selected work</a>
+                    <a href="#contact" class="inline-flex items-center justify-center px-8 py-4 text-sm font-semibold bg-white text-zinc-950 rounded-full hover:bg-zinc-100 transition-all">Begin a collaboration</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Selected Work -->
+    <section id="work" class="section-padding max-w-screen-2xl mx-auto px-8 md:px-12">
+        <div class="flex flex-col md:flex-row md:items-end md:justify-between mb-12">
+            <div>
+                <span class="text-xs font-semibold tracking-[2px] text-indigo-400">CURATED SELECTIONS</span>
+                <h2 class="text-5xl font-semibold tracking-tighter mt-2">Selected Work</h2>
+            </div>
+            <p class="mt-4 md:mt-0 max-w-md text-zinc-400 text-[15px]">A selection of recent projects demonstrating our commitment to strategic clarity and refined execution.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6">
+            <div class="work-card group premium-card bg-zinc-900 border border-zinc-800 rounded-3xl overflow-hidden">
+                <div class="relative overflow-hidden aspect-[16/10]">
+                    <img src="https://picsum.photos/id/1005/1200/800" class="w-full h-full object-cover" alt="Lumina">
+                    <div class="absolute top-4 right-4 px-3 py-1 bg-black/60 backdrop-blur-md rounded-full text-xs font-medium">2024</div>
+                </div>
+                <div class="p-7">
+                    <h3 class="font-semibold text-2xl tracking-tight">Lumina</h3>
+                    <p class="text-xs text-zinc-500">Logo Design • 2024</p>
+                    <p class="mt-4 text-zinc-400 text-[14.5px]">A sophisticated logotype and mark system for an independent film production company.</p>
+                </div>
+            </div>
+
+            <div class="work-card group premium-card bg-zinc-900 border border-zinc-800 rounded-3xl overflow-hidden">
+                <div class="relative overflow-hidden aspect-[16/10]">
+                    <img src="https://picsum.photos/id/1016/1200/800" class="w-full h-full object-cover" alt="Caledonia Advisory">
+                    <div class="absolute top-4 right-4 px-3 py-1 bg-black/60 backdrop-blur-md rounded-full text-xs font-medium">2025</div>
+                </div>
+                <div class="p-7">
+                    <h3 class="font-semibold text-2xl tracking-tight">Caledonia Advisory</h3>
+                    <p class="text-xs text-zinc-500">Website Design • 2025</p>
+                    <p class="mt-4 text-zinc-400 text-[14.5px]">A meticulously crafted digital platform for a Scottish financial advisory firm.</p>
+                </div>
+            </div>
+
+            <div class="work-card group premium-card bg-zinc-900 border border-zinc-800 rounded-3xl overflow-hidden">
+                <div class="relative overflow-hidden aspect-[16/10]">
+                    <img src="https://picsum.photos/id/1033/1200/800" class="w-full h-full object-cover" alt="Thread & Loom">
+                    <div class="absolute top-4 right-4 px-3 py-1 bg-black/60 backdrop-blur-md rounded-full text-xs font-medium">2024</div>
+                </div>
+                <div class="p-7">
+                    <h3 class="font-semibold text-2xl tracking-tight">Thread &amp; Loom</h3>
+                    <p class="text-xs text-zinc-500">Brand Messaging • 2024</p>
+                    <p class="mt-4 text-zinc-400 text-[14.5px]">Strategic positioning for a heritage-inspired Scottish textile brand.</p>
+                </div>
+            </div>
+
+            <div class="work-card group premium-card bg-zinc-900 border border-zinc-800 rounded-3xl overflow-hidden">
+                <div class="relative overflow-hidden aspect-[16/10]">
+                    <img src="https://picsum.photos/id/160/1200/800" class="w-full h-full object-cover" alt="Orion Partners">
+                    <div class="absolute top-4 right-4 px-3 py-1 bg-black/60 backdrop-blur-md rounded-full text-xs font-medium">2025</div>
+                </div>
+                <div class="p-7">
+                    <h3 class="font-semibold text-2xl tracking-tight">Orion Partners</h3>
+                    <p class="text-xs text-zinc-500">Identity &amp; Digital • 2025</p>
+                    <p class="mt-4 text-zinc-400 text-[14.5px]">Comprehensive visual identity and digital platform for a strategic consultancy.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services -->
+    <section id="services" class="section-padding bg-zinc-900 border-y border-zinc-800">
+        <div class="max-w-screen-2xl mx-auto px-8 md:px-12">
+            <div class="max-w-2xl mb-14">
+                <span class="text-xs font-semibold tracking-[2px] text-indigo-400">WHAT WE DELIVER</span>
+                <h2 class="text-5xl font-semibold tracking-tighter mt-2">Services</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-6">
+                <div class="service-card bg-zinc-950 border border-zinc-800 rounded-3xl p-8 group">
+                    <div class="w-12 h-12 flex items-center justify-center rounded-2xl bg-zinc-900 mb-8 group-hover:bg-indigo-950 transition-colors">
+                        <i class="fa-solid fa-palette text-3xl text-indigo-400"></i>
+                    </div>
+                    <h3 class="font-semibold text-3xl tracking-tight mb-2">Logo Design</h3>
+                    <div class="text-3xl font-semibold tracking-tighter mb-4">£200</div>
+                    <p class="text-zinc-400 leading-relaxed text-[15px]">We create distinctive, versatile marks and comprehensive logo systems that encapsulate a brand’s essence with clarity and longevity.</p>
+                </div>
+
+                <div class="service-card bg-zinc-950 border border-zinc-800 rounded-3xl p-8 group">
+                    <div class="w-12 h-12 flex items-center justify-center rounded-2xl bg-zinc-900 mb-8 group-hover:bg-indigo-950 transition-colors">
+                        <i class="fa-solid fa-globe text-3xl text-indigo-400"></i>
+                    </div>
+                    <h3 class="font-semibold text-3xl tracking-tight mb-2">Website Design</h3>
+                    <div class="text-3xl font-semibold tracking-tighter mb-4">£300</div>
+                    <p class="text-zinc-400 leading-relaxed text-[15px]">We design thoughtful, high-performance digital experiences that balance aesthetic refinement with strategic functionality.</p>
+                </div>
+
+                <div class="service-card bg-zinc-950 border border-zinc-800 rounded-3xl p-8 group">
+                    <div class="w-12 h-12 flex items-center justify-center rounded-2xl bg-zinc-900 mb-8 group-hover:bg-indigo-950 transition-colors">
+                        <i class="fa-solid fa-comments text-3xl text-indigo-400"></i>
+                    </div>
+                    <h3 class="font-semibold text-3xl tracking-tight mb-2">Brand Messaging</h3>
+                    <div class="text-3xl font-semibold tracking-tighter mb-4">£250</div>
+                    <p class="text-zinc-400 leading-relaxed text-[15px]">We develop precise language frameworks, positioning statements, and signature messaging that articulate value with sophistication.</p>
+                </div>
+
+                <div class="service-card bg-zinc-950 border border-zinc-800 rounded-3xl p-8 group">
+                    <div class="w-12 h-12 flex items-center justify-center rounded-2xl bg-zinc-900 mb-8 group-hover:bg-indigo-950 transition-colors">
+                        <i class="fa-solid fa-gem text-3xl text-indigo-400"></i>
+                    </div>
+                    <h3 class="font-semibold text-3xl tracking-tight mb-2">Full Brand Identity</h3>
+                    <div class="text-3xl font-semibold tracking-tighter mb-4">£600</div>
+                    <p class="text-zinc-400 leading-relaxed text-[15px]">A complete visual and verbal identity package including logo, website, messaging, colour systems, and usage guidelines.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section-padding max-w-screen-2xl mx-auto px-8 md:px-12">
+        <div class="max-w-4xl">
+            <span class="text-xs font-semibold tracking-[2px] text-indigo-400">OUR PRACTICE</span>
+            <h2 class="text-5xl font-semibold tracking-tighter mt-3">A measured approach to visual craft.</h2>
+            
+            <div class="mt-8 space-y-6 text-[15.5px] text-zinc-300">
+                <p>Nova Studio was founded in Scotland with a clear conviction: that exceptional design emerges from deep listening, rigorous thinking, and an unwavering commitment to quality.</p>
+                <p>We partner with small businesses and startups across the United Kingdom who value substance over spectacle. Our work is characterised by strategic clarity and refined aesthetics.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section-padding border-t border-zinc-800 bg-zinc-900">
+        <div class="max-w-screen-2xl mx-auto px-8 md:px-12">
+            <div class="max-w-3xl">
+                <span class="text-xs font-semibold tracking-[2px] text-indigo-400">NEXT STEPS</span>
+                <h2 class="text-5xl font-semibold tracking-tighter mt-2">Let’s begin.</h2>
+                <p class="mt-4 text-lg text-zinc-400">We welcome thoughtful enquiries from small businesses and startups across the United Kingdom.</p>
+            </div>
+
+            <div class="mt-14 grid md:grid-cols-12 gap-x-16">
+                <div class="md:col-span-5">
+                    <div class="space-y-8">
+                        <div>
+                            <div class="text-xs tracking-[1.5px] text-zinc-500 mb-2">EMAIL</div>
+                            <a href="mailto:enquiries@novastudio.co.uk" class="text-2xl font-medium tracking-tight hover:text-indigo-400">enquiries@novastudio.co.uk</a>
+                        </div>
+                        <div>
+                            <div class="text-xs tracking-[1.5px] text-zinc-500 mb-2">LOCATION</div>
+                            <div class="text-xl font-medium">Scotland, United Kingdom</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="md:col-span-7 mt-10 md:mt-0">
+                    <form id="contact-form" action="https://formspree.io/f/YOUR_FORMSPREE_ENDPOINT_HERE" method="POST" class="space-y-6">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                            <div>
+                                <label class="block text-xs tracking-wider text-zinc-400 mb-2">FULL NAME</label>
+                                <input type="text" name="name" required class="form-input w-full bg-zinc-950 border border-zinc-700 rounded-2xl px-5 py-3.5 text-sm">
+                            </div>
+                            <div>
+                                <label class="block text-xs tracking-wider text-zinc-400 mb-2">EMAIL ADDRESS</label>
+                                <input type="email" name="email" required class="form-input w-full bg-zinc-950 border border-zinc-700 rounded-2xl px-5 py-3.5 text-sm">
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <label class="block text-xs tracking-wider text-zinc-400 mb-2">SERVICE OF INTEREST</label>
+                            <select name="service" required class="form-input w-full bg-zinc-950 border border-zinc-700 rounded-2xl px-5 py-3.5 text-sm">
+                                <option value="">Please select...</option>
+                                <option value="Logo Design">Logo Design (£200)</option>
+                                <option value="Website Design">Website Design (£300)</option>
+                                <option value="Brand Messaging">Brand Messaging (£250)</option>
+                                <option value="Full Brand Identity">Full Brand Identity (£600)</option>
+                            </select>
+                        </div>
+                        
+                        <div>
+                            <label class="block text-xs tracking-wider text-zinc-400 mb-2">PROJECT DETAILS</label>
+                            <textarea name="message" rows="5" required class="form-input w-full bg-zinc-950 border border-zinc-700 rounded-3xl px-5 py-4 text-sm"></textarea>
+                        </div>
+                        
+                        <button type="submit" class="w-full md:w-auto px-10 py-4 bg-white text-zinc-950 font-semibold text-sm rounded-full">Submit enquiry</button>
+                    </form>
+
+                    <div id="form-success" class="hidden mt-6 p-6 bg-emerald-950/30 border border-emerald-900/60 rounded-3xl">
+                        <p class="font-semibold text-emerald-300">Thank you for your enquiry.</p>
+                        <p class="text-sm text-emerald-400/90 mt-1">We will respond within two business days.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="border-t border-zinc-800 bg-zinc-950 py-8">
+        <div class="max-w-screen-2xl mx-auto px-8 text-xs text-zinc-500 flex flex-col md:flex-row justify-between gap-y-2">
+            <div>© 2026 Nova Studio. All rights reserved.</div>
+            <div>Scotland, United Kingdom</div>
+        </div>
+    </footer>
+
+    <script>
+        // Mobile menu
+        const menuButton = document.getElementById('mobile-menu-button');
+        menuButton.addEventListener('click', () => {
+            const menu = document.createElement('div');
+            menu.className = 'fixed inset-0 bg-zinc-950 z-[60] p-8';
+            menu.innerHTML = `
+                <div class="flex justify-end mb-8">
+                    <button class="text-3xl">&times;</button>
+                </div>
+                <div class="flex flex-col gap-y-6 text-lg">
+                    <a href="#work" class="text-white">Work</a>
+                    <a href="#services" class="text-white">Services</a>
+                    <a href="#about" class="text-white">About</a>
+                    <a href="#contact" class="text-white">Contact</a>
+                    <a href="#contact" class="mt-6 inline-block text-center px-6 py-3 bg-white text-zinc-950 rounded-full font-semibold">Start a project</a>
+                </div>
+            `;
+            document.body.appendChild(menu);
+            menu.querySelector('button').onclick = () => menu.remove();
+            menu.querySelectorAll('a').forEach(a => a.onclick = () => menu.remove());
+        });
+
+        // Contact form
+        const form = document.getElementById('contact-form');
+        const success = document.getElementById('form-success');
+
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+            form.style.display = 'none';
+            success.style.display = 'block';
+        });
+    </script>
+</body>
+</html>
